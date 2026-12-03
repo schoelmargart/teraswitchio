@@ -51,11 +51,25 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int still_meadow();
-extern "C" void sable_marble();
-extern "C" void amber_canyon();
-extern "C" void amber_spruce();
-extern "C" void misty_lantern();
+extern "C" void lunar_meadow();
+extern "C" void bright_fjord();
+extern "C" void serene_haven();
 
 int main() {
     reverse_digits();
@@ -64,9 +78,10 @@ int main() {
     shift_left();
     least_multiple();
     leading_zeros();
-    sable_marble();
-    amber_canyon();
-    amber_spruce();
-    misty_lantern();
+    sum_pair();
+    alternate_sum();
+    lunar_meadow();
+    bright_fjord();
+    serene_haven();
     return still_meadow();
 }
