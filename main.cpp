@@ -32,16 +32,41 @@ void shift_left() {
     (void)shifted;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
 extern "C" int still_meadow();
-extern "C" void cobalt_fjord();
-extern "C" void quiet_thorn();
+extern "C" void sable_marble();
+extern "C" void amber_canyon();
+extern "C" void amber_spruce();
+extern "C" void misty_lantern();
 
 int main() {
     reverse_digits();
     collect_triples();
     average_values();
     shift_left();
-    cobalt_fjord();
-    quiet_thorn();
+    least_multiple();
+    leading_zeros();
+    sable_marble();
+    amber_canyon();
+    amber_spruce();
+    misty_lantern();
     return still_meadow();
 }
